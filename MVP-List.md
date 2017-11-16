@@ -6,5 +6,5 @@
 * Commenting on stories
 * Follows and feed
 * Likes
-+ Bonus: Topics/categories
-+ Bonus: Bookmarks
+* Bonus: Topics/categories
+* Bonus: Bookmarks
