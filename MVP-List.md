@@ -1,4 +1,3 @@
-# MVP List
 _**Abstract**_ is a social media application, based off of Medium. It allows users to post their stories to share with the world, it lets users interact with other users by following them, and it lets users interact with other user's stories by liking them and allowing comments about them.
 
 The MVPs 4 through 7 will feature adequate styling similar to its inspiration, smooth and functional navigation, and adequate appropriate seeds to demonstrate its features.
