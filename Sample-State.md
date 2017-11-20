@@ -21,7 +21,7 @@
       },
       11: {
         id: 10,
-        username: "roses34",
+        username: "hunter12",
         img_url: "http://imgur.com/2oub4Y",
         followers: [4, 13, 56, 57, 59],
         following: [1, 3, 4, 5, 6],
