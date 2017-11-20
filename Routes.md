@@ -35,7 +35,7 @@
 - ```/signin```
 - ```/signup```
 - ```/feed``` - stories feed, homepage
-- ```/users/:userId``` - user profile
+- ```/users/:userId``` - user profile, used to access new/edit story function
 - ```/stories/new``` - create a new story
 - ```/stories/:storyId``` - show a single story
 - ```/stories/:storyId/edit``` - update a story
