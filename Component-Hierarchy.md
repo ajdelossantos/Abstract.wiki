@@ -2,7 +2,8 @@
 - ```Root```
     - ```App```
         - ```NavBar```
-        - MainContent
+        - ```MainContent```
+            * This will hold all other components
 
 ## NavBar
 - Components
