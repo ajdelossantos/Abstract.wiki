@@ -29,9 +29,9 @@
 * ```StoryShowContainer``` + ```StoryShow```
     * Route: ```/#/stories/:storyId```
     * State: ```stories[:id]``` and ```users[:id]```
-* Components:
-    * ```LikeCounter``` + ```FollowsCounter```
-        * _NB: Not sure if these are functional? Not sure if these go here?_
+    * Components:
+        * ```LikeCounter``` + ```FollowsCounter```
+            * _NB: Not sure if these are functional? Not sure if these go here?_
 
 - ```CommentsFormContainer``` + ```CommentsForm```
     - Route: ```/#/stories/:storyId/comments/new```
@@ -44,8 +44,8 @@
 - ```UserProfile```
     - Route: ```/#/users/:userId```
     - State: ```users[:id]``` and ```stories[:id]
-- Components:
-    - ```StoryFormContainer``` + ```StoryForm```
-    - Route: ```/#/stories/new```
-    - State: ```errors.post_form```
+    - Components:
+        - ```StoryFormContainer``` + ```StoryForm```
+        - Route: ```/#/stories/new```
+        - State: ```errors.post_form```
 
