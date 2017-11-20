@@ -2,7 +2,7 @@ Welcome to the Abstract wiki!
 
 # Abstract Proposal
 
-[Abstract Heroku]() (Coming December 1, 2017)
+[Abstract Heroku]() (link live November 22, 2017)
 
 + [Component Hierarchy](https://github.com/ajdelossantos/Abstract/wiki/Component-Hierarchy)
 + [Database Schema](https://github.com/ajdelossantos/Abstract/wiki/Database-Schema)
