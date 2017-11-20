@@ -1,4 +1,4 @@
-**USERS**
+**users**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -10,12 +10,9 @@
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
 
-* Associations
-```ruby
-has_many :stories, :comments
-```
+* Associations: TBD
 
-**POSTS, aliased as STORIES**
+**posts, aliased as Stories**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -27,10 +24,11 @@ has_many :stories, :comments
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
 
+* indexed on ```ruby[:title, :author_id], unique: true```
 * ```author_id``` references ```users```
 * Associations: TBD
 
-**COMMENTS**
+**comments**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -45,7 +43,7 @@ has_many :stories, :comments
 * ```author_id``` references ```users```
 * Associations: TBD
 
-**LIKES**
+**likes**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -59,7 +57,7 @@ has_many :stories, :comments
 * ```story_id``` references ```stories```
 * Associations: TBD
 
-**FOLLOWS**
+**follows**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
