@@ -10,7 +10,10 @@
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
 
-* Associations: TBD
+* Associations
+```ruby
+has_many :things
+```
 
 **STORIES**
 
