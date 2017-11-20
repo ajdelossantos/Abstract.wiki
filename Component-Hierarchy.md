@@ -45,6 +45,6 @@
     - State: ```users[:id]``` and ```stories[:id]
 - Components:
     - ```StoryFormContainer``` + ```StoryForm```
-    - Route: /#/stories/new
+    - Route: ```/#/stories/new```
     - State: ```errors.post_form```
 
