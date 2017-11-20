@@ -12,7 +12,8 @@
 
 * Associations: TBD
 
-# **posts** _aliased as_ 'Stories'
+# **posts**
+### _aliased as_ 'Stories'
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
