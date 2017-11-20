@@ -41,7 +41,7 @@
     - State: ```comments```
 
 ## User
--```UserProfile```
+- ```UserProfile```
     - Route: ```/#/users/:userId```
     - State: ```users[:id]``` and ```stories[:id]
 - Components:
