@@ -12,10 +12,10 @@
 
 * Associations
 ```ruby
-has_many :things
+has_many :stories, :comments
 ```
 
-**STORIES**
+**POSTS, aliased as STORIES**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
