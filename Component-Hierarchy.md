@@ -44,7 +44,7 @@
     - Route: ```/#/users/:userId```
     - State: ```users[:id]``` and ```stories[:id]
 - Components:
-    -```StoryFormContainer``` + ```StoryForm```
+    - ```StoryFormContainer``` + ```StoryForm```
     - Route: /#/stories/new
     - State: ```errors.post_form```
 
