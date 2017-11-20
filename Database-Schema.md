@@ -12,7 +12,7 @@
 
 * Associations: TBD
 
-**posts, aliased as Stories**
+**posts** _aliased as_ 'Stories'
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -24,7 +24,7 @@
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
 
-* indexed on ```ruby[:title, :author_id], unique: true```
+* indexed on ```[:title, :author_id], unique: true```
 * ```author_id``` references ```users```
 * Associations: TBD
 
@@ -41,7 +41,7 @@
 
 * ```story_id``` references ```stories```
 * ```author_id``` references ```users```
-* Associations: TBD
+* Associations: ```belongs_to :post, :author
 
 **likes**
 
@@ -55,7 +55,7 @@
 
 * ```author_id``` references ```users```
 * ```story_id``` references ```stories```
-* Associations: TBD
+* Associations: ```belongs_to :user, :post```
 
 **follows**
 
@@ -69,4 +69,4 @@
 
 * ```follower_id``` references ```users```
 * ```followee_id``` references ```users```
-* Associations: TBD
+* Associations: ```belongs_to :follower, :followee```
