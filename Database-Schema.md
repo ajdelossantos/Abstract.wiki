@@ -12,7 +12,7 @@
 
 * Associations: TBD
 
-**Stories**
+**STORIES**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -27,7 +27,7 @@
 * ```author_id``` references ```users```
 * Associations: TBD
 
-**Comments**
+**COMMENTS**
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
 |```id```|integer|not null, primary key|
@@ -41,7 +41,7 @@
 * ```author_id``` references ```users```
 * Associations: TBD
 
-**Likes**
+**LIKES**
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
 |```id```|integer|not null, primary key|
@@ -54,7 +54,7 @@
 * ```story_id``` references ```stories```
 * Associations: TBD
 
-**Follows**
+**FOLLOWS**
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
 |```id```|integer|not null, primary key|
