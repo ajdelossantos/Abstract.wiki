@@ -28,6 +28,7 @@
 * Associations: TBD
 
 **COMMENTS**
+
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
 |```id```|integer|not null, primary key|
@@ -42,6 +43,7 @@
 * Associations: TBD
 
 **LIKES**
+
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
 |```id```|integer|not null, primary key|
@@ -55,6 +57,7 @@
 * Associations: TBD
 
 **FOLLOWS**
+
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
 |```id```|integer|not null, primary key|
