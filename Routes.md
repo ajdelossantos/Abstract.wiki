@@ -35,8 +35,8 @@
 - ```/signin```
 - ```/signup```
 - ```/feed``` - stories feed, homepage
-- ```/users/:userId - user profile
-- ```/stories/new - create a new story
+- ```/users/:userId``` - user profile
+- ```/stories/new``` - create a new story
 - ```/stories/:storyId``` - show a single story
 - ```/stories/:storyId/edit``` - update a story
 - ```/comments``` - display all comments belonging to a story
