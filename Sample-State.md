@@ -81,7 +81,8 @@
   },
   errors: {
     login: ["Invalid credentials."],
-    post_form: ["Title or boday cannot be blank."]
+    post_form: ["Title or body cannot be blank."],
+    comment_form: ["Body cannot be blank."]
   },
   session: {
     currentUser:{
