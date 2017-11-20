@@ -1,4 +1,4 @@
-**users**
+# users
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -12,7 +12,7 @@
 
 * Associations: TBD
 
-**posts** _aliased as_ 'Stories'
+# **posts** _aliased as_ 'Stories'
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -28,7 +28,7 @@
 * ```author_id``` references ```users```
 * Associations: TBD
 
-**comments**
+# **comments**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -43,7 +43,7 @@
 * ```author_id``` references ```users```
 * Associations: ```belongs_to :post, :author
 
-**likes**
+# **likes**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
@@ -57,7 +57,7 @@
 * ```story_id``` references ```stories```
 * Associations: ```belongs_to :user, :post```
 
-**follows**
+# **follows**
 
 |**Column Name**|**Data Type**|**Details**|
 |---|---|---|
