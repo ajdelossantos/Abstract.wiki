@@ -43,7 +43,7 @@
 - ```StoryFormContainer``` + ```StoryForm```
     - Route: ```/#/stories/new```, ```/#/stories/edit```
     - State: ```errors.post_form```
-    + _NB: Access these through ```UserProfile```
+    + _NB: Access these through ```UserProfile```_
 
 ## User
 - ```UserProfile```
@@ -51,5 +51,5 @@
     - State: ```users[id]``` and ```stories[id]```
     - Components:
         + ```StoryIndexContainer``` + ```StoryIndex```
-            * _NB: These stories belong to the user; will probably have to nest these under users and will fix later
+            * _NB: These stories belong to the user; will probably have to nest these under users and will fix later_
 
