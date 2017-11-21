@@ -24,11 +24,11 @@
     * Note: no GET request due to route nested within stories
 
 ### follows
-- ```POST /api/follows``` - follows a user
+- ```POST /api/users/:id/follows``` - follows a user
 - ```DELETE /api/follows``` - unfollows a user
 
 ### likes
-- ```POST /api/likes``` - like a story
+- ```POST /api/stories/:id/likes``` - like a story
 - ```DELETE /api/likes``` - unlike a story
 
 ## Frontend Routes
@@ -39,5 +39,4 @@
 - ```/stories/new``` - create a new story
 - ```/stories/:storyId``` - show a single story
 - ```/stories/:storyId/edit``` - update a story
-- ```/comments``` - display all comments belonging to a story
-- ```/comments/new``` - add comment
+
