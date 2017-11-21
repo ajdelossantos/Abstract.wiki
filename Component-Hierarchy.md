@@ -10,7 +10,7 @@
     - ```NavBarContainer``` + ```NavBar```
         - State: ```session```
     - ```UserImg```
-        - State: ```session[:currentUser]```
+        - State: ```session[currentUser]```
 * _NB: Will reconsider 'new story' function from nav_
 
 ## Session
@@ -28,24 +28,28 @@
 ## Story Show
 * ```StoryShowContainer``` + ```StoryShow```
     * Route: ```/#/stories/:storyId```
-    * State: ```stories[:id]``` and ```users[:id]```
+    * State: ```stories[id]``` and ```users[id]```
     * Components:
         * ```LikeCounter``` + ```FollowsCounter```
             * _NB: Not sure if these are functional? Not sure if these go here?_
+        - ```CommentsFormContainer``` + ```CommentsForm```
+            - Route: ```/#/stories/:storyId/comments/new```
+            - State: ```errors.comment_form```
+        - ```CommentsContainer``` + ```Comments```
+                - Route: ```/#/stories/:storyId/comments```
+                - State: ```comments```
 
-- ```CommentsFormContainer``` + ```CommentsForm```
-    - Route: ```/#/stories/:storyId/comments/new```
-    - State: ```errors.comment_form```
-- ```CommentsContainer``` + ```Comments```
-    - Route: ```/#/stories/:storyId/comments```
-    - State: ```comments```
+## Story New/Edit
+- ```StoryFormContainer``` + ```StoryForm```
+    - Route: ```/#/stories/new```, ```/#/stories/edit```
+    - State: ```errors.post_form```
+    + _NB: Access these through ```UserProfile```
 
 ## User
 - ```UserProfile```
     - Route: ```/#/users/:userId```
-    - State: ```users[:id]``` and ```stories[:id]
+    - State: ```users[id]``` and ```stories[id]```
     - Components:
-        - ```StoryFormContainer``` + ```StoryForm```
-        - Route: ```/#/stories/new```
-        - State: ```errors.post_form```
+        + ```StoryIndexContainer``` + ```StoryIndex```
+            * _NB: These stories belong to the user; will probably have to nest these under users and will fix later
 
