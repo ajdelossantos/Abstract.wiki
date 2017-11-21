@@ -9,6 +9,7 @@
         img_url: "http://imgur.com/123abc",
         followers: [3, 5, 6, 7],
         following: [3, 10],
+        authored_stories: [10, 11, 12],
         current_user_follows: false
       },
       10: {
@@ -17,6 +18,7 @@
         img_url: "http://imgur.com/2oub4Y",
         followers: [2],
         following: [9, 23, 24],
+        authored_stories: [23, 24],
         current_user_follows: true
       },
       11: {
@@ -25,6 +27,7 @@
         img_url: "http://imgur.com/2oub4Y",
         followers: [4, 13, 56, 57, 59],
         following: [1, 3, 4, 5, 6],
+        authored_stories: [13, 14, 15, 16, 17],
         current_user_follows: false
       }
     },
@@ -42,7 +45,7 @@
       },
       23: {
         id: 23,
-        title: "Why not?",
+        title: "Why Not?",
         img_url: "http://en.wikipedia.org/.../thing.png",
         author_id: 10,
         updated_at: "2017-11-20T02:43:53.541Z"
