@@ -28,7 +28,7 @@
 ## Story Show
 * ```StoryShowContainer``` + ```StoryShow```
     * Route: ```/#/stories/:storyId```
-    * State: ```stories[id]``` and ```users[id]```
+    * State: ```stories[:id]``` and ```users[:id]```
     * Components:
         * ```LikesContainer``` + ```LikesCounter```
         * ```FollowsContainer``` + ```FollowsCounter```
@@ -49,7 +49,7 @@
 ## User
 - ```UserProfile```
     - Route: ```/#/users/:userId```
-    - State: ```users[id]``` and ```stories[id]```
+    - State: ```users[:id]``` and ```stories[:id]```
     - Components:
         + ```StoryIndexContainer``` + ```StoryIndex```
             * _NB: These stories belong to the user; will probably have to nest these under users and will fix later_
