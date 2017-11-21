@@ -30,14 +30,15 @@
     * Route: ```/#/stories/:storyId```
     * State: ```stories[id]``` and ```users[id]```
     * Components:
-        * ```LikeCounter``` + ```FollowsCounter```
-            * _NB: Not sure if these are functional? Not sure if these go here?_
+        * ```LikesContainer``` + ```LikesCounter```
+        * ```FollowsContainer``` + ```FollowsCounter```
+            * _TODO Figure out routes_
         - ```CommentsFormContainer``` + ```CommentsForm```
             - Route: ```/#/stories/:storyId/comments/new```
             - State: ```errors.comment_form```
         - ```CommentsContainer``` + ```Comments```
-                - Route: ```/#/stories/:storyId/comments```
-                - State: ```comments```
+            - Route: ```/#/stories/:storyId/comments```
+            - State: ```comments```
 
 ## Story New/Edit
 - ```StoryFormContainer``` + ```StoryForm```
