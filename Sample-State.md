@@ -83,7 +83,7 @@
     loading: false/true
   },
   errors: {
-    login: ["Invalid credentials."],
+    session: ["Invalid credentials."],
     post_form: ["Title or body cannot be blank."],
     comment_form: ["Body cannot be blank."]
   },
