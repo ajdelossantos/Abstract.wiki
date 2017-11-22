@@ -16,7 +16,7 @@
 ## Session
 * ```SessionFormContainer``` + ```SessionForm```
     * Route: ```/#/signin``` and ```/#/signup```
-    * State: ```errors.login```
+    * State: ```errors.session```
 
 ## Story Feed
 * ```StoryIndexContainer``` + ```StoryIndex```
