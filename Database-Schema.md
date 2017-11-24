@@ -55,7 +55,7 @@ belongs_to :author
 
 * ```story_id``` references ```stories```
 * ```author_id``` references ```users```
-* Associations: ```belongs_to :post, :author
+* Associations: ```belongs_to :post, :author```
 
 # **likes**
 
