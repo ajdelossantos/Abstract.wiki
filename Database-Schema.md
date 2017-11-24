@@ -10,7 +10,14 @@
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
 
-* Associations: TBD
+* Associations:
+
+```ruby
+has_many :authored_stories
+  class_name: 'Story',
+  foreign_key: :author_id,
+  primary_key: :id
+```
 
 # **stories**
 
@@ -26,7 +33,14 @@
 
 * indexed on ```[:title, :author_id], unique: true```
 * ```author_id``` references ```users```
-* Associations: TBD
+* Associations:
+
+```ruby
+belongs_to :author
+  class_name: 'User',
+  foreign_key: :author_id,
+  primary_key: :id
+```
 
 # **comments**
 
