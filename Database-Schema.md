@@ -74,7 +74,7 @@ belongs_to :story,
 
 belongs_to :user,
   class_name: 'User',
-  foreign_key: :author_id
+  foreign_key: :author_id,
   primary_key: :id
 ```
 
