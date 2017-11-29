@@ -17,6 +17,11 @@ has_many :authored_stories
   class_name: 'Story',
   foreign_key: :author_id,
   primary_key: :id
+
+has_many :authored_comments,
+  class_name: 'Comments',
+  foreign_key: :author_id
+  primary_key: :id
 ```
 
 # **stories**
@@ -40,6 +45,11 @@ belongs_to :author
   class_name: 'User',
   foreign_key: :author_id,
   primary_key: :id
+
+has_many :comments,
+  class_name: 'Comments',
+  foreign_key: :story_id,
+  primary_key: :id
 ```
 
 # **comments**
@@ -55,7 +65,18 @@ belongs_to :author
 
 * ```story_id``` references ```stories```
 * ```author_id``` references ```users```
-* Associations: ```belongs_to :post, :author```
+* Associations: 
+```ruby
+belongs_to :story,
+  class_name: 'Story',
+  foreign_key: :story_id,
+  primary_key: :id
+
+belongs_to :user,
+  class_name: 'User',
+  foreign_key: :author_id
+  primary_key: :id
+```
 
 # **likes**
 
