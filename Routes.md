@@ -19,7 +19,6 @@
 - ```DELETE /api/stories/:id``` - deletes a story
 
 ### comments
-- ```GET /api/stories/:id/comments``` - gets a story's comments
 - ```POST /api/stories/:id/comments``` - creates new comment
 - ```DELETE /api/comments/:id``` - deletes a comment
     * Note: no GET request due to route nested within stories
