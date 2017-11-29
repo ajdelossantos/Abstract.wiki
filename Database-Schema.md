@@ -20,7 +20,7 @@ has_many :authored_stories,
 
 has_many :authored_comments,
   class_name: 'Comments',
-  foreign_key: :author_id
+  foreign_key: :author_id,
   primary_key: :id
 ```
 
