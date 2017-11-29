@@ -13,7 +13,7 @@
 * Associations:
 
 ```ruby
-has_many :authored_stories
+has_many :authored_stories,
   class_name: 'Story',
   foreign_key: :author_id,
   primary_key: :id
@@ -41,7 +41,7 @@ has_many :authored_comments,
 * Associations:
 
 ```ruby
-belongs_to :author
+belongs_to :author,
   class_name: 'User',
   foreign_key: :author_id,
   primary_key: :id
