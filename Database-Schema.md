@@ -88,6 +88,7 @@ belongs_to :user,
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
 
+* ```add_index :likes, [:user_id, :story_id], unique: true```
 * ```author_id``` references ```users```
 * ```story_id``` references ```stories```
 * Associations: ```belongs_to :user, :post```
