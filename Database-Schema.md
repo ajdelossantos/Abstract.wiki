@@ -22,6 +22,11 @@ has_many :authored_comments,
   class_name: 'Comments',
   foreign_key: :author_id,
   primary_key: :id
+
+has_many :liked_stories,
+  class_name: 'Like',
+  foreign_key: :user_id,
+  primary_key: :id
 ```
 
 # **stories**
@@ -48,6 +53,11 @@ belongs_to :author,
 
 has_many :comments,
   class_name: 'Comments',
+  foreign_key: :story_id,
+  primary_key: :id
+
+has_many :likes,
+  class_name: 'Like',
   foreign_key: :story_id,
   primary_key: :id
 ```
@@ -88,10 +98,21 @@ belongs_to :user,
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
 
-* ```add_index :likes, [:user_id, :story_id], unique: true```
+* indexed on ```:likes, [:user_id, :story_id], unique: true```
 * ```author_id``` references ```users```
 * ```story_id``` references ```stories```
-* Associations: ```belongs_to :user, :post```
+* Associations:
+```ruby
+belongs_to :user,
+  class_name: 'User',
+  foreign_key: :user_id,
+  primary_key: :id
+
+belongs_to :story,
+  class_name: 'Story',
+  foreign_key: :story_id,
+  primary_key: :id
+```
 
 # **follows**
 
