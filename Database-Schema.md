@@ -99,6 +99,7 @@ belongs_to :user,
 |```updated_at```|datetime|not null|
 
 * indexed on ```:likes, [:user_id, :story_id], unique: true```
+* model validation: ```:story, uniqueness: { scope: :user }```
 * ```author_id``` references ```users```
 * ```story_id``` references ```stories```
 * Associations:
