@@ -29,7 +29,7 @@ has_many :liked_stories,
   primary_key: :id
 
 has_many :following,
-  class_name: 'Follow'
+  class_name: 'Follow',
   foreign_key: :follower_id,
   primary_id: :id
 
