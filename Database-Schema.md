@@ -28,7 +28,23 @@ has_many :liked_stories,
   foreign_key: :user_id,
   primary_key: :id
 
+has_many :following,
+  class_name: 'Follow'
+  foreign_key: :follower_id,
+  primary_id: :id
 
+has_many :followees,
+  through: :following,
+  source: :followees
+
+has_many :follows,
+  class_name: 'Follow',
+  foreign_key: :followee_id,
+  primary_key: :id
+
+has_many :followers,
+  through: :follows,
+  source: :follower
 ```
 
 # **stories**
@@ -62,24 +78,6 @@ has_many :likes,
   class_name: 'Like',
   foreign_key: :story_id,
   primary_key: :id
-
-has_many :following,
-  class_name: 'Follow'
-  foreign_key: :follower_id,
-  primary_id: :id
-
-has_many :followees,
-  through: :following,
-  source: :followees
-
-has_many :follows,
-  class_name: 'Follow',
-  foreign_key: :followee_id,
-  primary_key: :id
-
-has_many :followers,
-  through: :follows,
-  source: :follower
 ```
 
 # **comments**
