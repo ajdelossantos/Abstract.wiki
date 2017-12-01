@@ -53,4 +53,3 @@
     - Components:
         + ```StoryIndexContainer``` + ```StoryIndex```
             * _NB: These stories belong to the user; will probably have to nest these under users and will fix later_
-
