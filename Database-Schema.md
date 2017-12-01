@@ -27,6 +27,8 @@ has_many :liked_stories,
   class_name: 'Like',
   foreign_key: :user_id,
   primary_key: :id
+
+
 ```
 
 # **stories**
@@ -60,6 +62,24 @@ has_many :likes,
   class_name: 'Like',
   foreign_key: :story_id,
   primary_key: :id
+
+has_many :following,
+  class_name: 'Follow'
+  foreign_key: :follower_id,
+  primary_id: :id
+
+has_many :followees,
+  through: :following,
+  source: :followees
+
+has_many :follows,
+  class_name: 'Follow',
+  foreign_key: :followee_id,
+  primary_key: :id
+
+has_many :followers,
+  through: :follows,
+  source: :follower
 ```
 
 # **comments**
@@ -125,6 +145,18 @@ belongs_to :story,
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
 
+* validations: ```:follower, uniqueness: { scope: :followee }```
 * ```follower_id``` references ```users```
 * ```followee_id``` references ```users```
-* Associations: ```belongs_to :follower, :followee```
+* Associations: 
+```ruby
+belongs_to :follower,
+  class_name: 'User',
+  foreign_key: :follower_id,
+  primary_id: :id
+
+belongs_to :followee,
+  class_name: 'User',
+  foreign_key: :followee_id,
+  primary_id: :id
+```
