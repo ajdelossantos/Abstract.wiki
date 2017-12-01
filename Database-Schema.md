@@ -35,7 +35,7 @@ has_many :following,
 
 has_many :followees,
   through: :following,
-  source: :followees
+  source: :followee
 
 has_many :follows,
   class_name: 'Follow',
