@@ -143,6 +143,7 @@ belongs_to :story,
 |```created_at```|datetime|not null|
 |```updated_at```|datetime|not null|
 
+* indexed on ```:follows, [:follower_id, :followee_id], unique: true```
 * validations: ```:follower, uniqueness: { scope: :followee }```
 * ```follower_id``` references ```users```
 * ```followee_id``` references ```users```
