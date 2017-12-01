@@ -31,7 +31,7 @@ has_many :liked_stories,
 has_many :following,
   class_name: 'Follow',
   foreign_key: :follower_id,
-  primary_id: :id
+  primary_key: :id
 
 has_many :followees,
   through: :following,
