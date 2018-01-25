@@ -100,7 +100,7 @@
 
 ```
 
-# Production Sample State (post-facto)
+# Production Sample State (ex post-facto)
 
 ```js
 {
