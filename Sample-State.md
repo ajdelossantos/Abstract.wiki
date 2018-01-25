@@ -1,4 +1,4 @@
-# Tentative Sample State
+# Proposed Sample State
 
 ```js
 
